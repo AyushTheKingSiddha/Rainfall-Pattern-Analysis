@@ -1,3 +1,6 @@
+# Author & Developer Watermark: Ayush Siddhas
+# Rainfall Pattern Analysis GUI Application
+
 import os
 import sys
 
@@ -18,7 +21,7 @@ import threading
 import time
 
 # Import our analysis module
-from rainfall_analysis import RainfallAnalysis, generate_sample_climate_data
+from rainfall_analysis import RainfallAnalysis, generate_sample_climate_data, WATERMARK_TEXT
 
 
 class RainfallAnalysisGUI:
@@ -26,7 +29,7 @@ class RainfallAnalysisGUI:
     
     def __init__(self, root):
         self.root = root
-        self.root.title("Rainfall Pattern Analysis System for India (1998-2020)")
+        self.root.title("Rainfall Pattern Analysis System for India | Developed by Ayush Siddhas")
         self.root.geometry("1400x900")
         self.root.state('zoomed')  # Maximize window
         
@@ -67,9 +70,9 @@ class RainfallAnalysisGUI:
         self.root.columnconfigure(0, weight=1)
         self.root.rowconfigure(0, weight=1)
         
-        # Title
+        # Title with Watermark / Credit
         title_label = ttk.Label(main_container, 
-                               text="🌧️ IMERG GPM Rainfall Pattern Analysis for India",
+                               text="🌧️ IMERG GPM Rainfall Pattern Analysis for India (By Ayush Siddhas)",
                                style='Header.TLabel')
         title_label.grid(row=0, column=0, columnspan=2, pady=10)
         
@@ -1749,6 +1752,8 @@ class RainfallAnalysisGUI:
             cbar.locator = ticker.MaxNLocator(nbins=8)
             cbar.update_ticks()
         
+        self.figure.text(0.99, 0.01, WATERMARK_TEXT, fontsize=8, color='gray',
+                          ha='right', va='bottom', alpha=0.7, fontstyle='italic')
         self.figure.tight_layout()
         self.canvas.draw()
     
@@ -1771,6 +1776,8 @@ class RainfallAnalysisGUI:
         ax.legend()
         ax.grid(True, alpha=0.3)
         
+        self.figure.text(0.99, 0.01, WATERMARK_TEXT, fontsize=8, color='gray',
+                          ha='right', va='bottom', alpha=0.7, fontstyle='italic')
         self.figure.tight_layout()
         self.canvas.draw()
     
@@ -1805,6 +1812,8 @@ class RainfallAnalysisGUI:
         ax.legend()
         ax.grid(True, alpha=0.3)
         
+        self.figure.text(0.99, 0.01, WATERMARK_TEXT, fontsize=8, color='gray',
+                          ha='right', va='bottom', alpha=0.7, fontstyle='italic')
         self.figure.tight_layout()
         self.canvas.draw()
     
@@ -1821,6 +1830,8 @@ class RainfallAnalysisGUI:
         ax.set_title(title, fontweight='bold')
         ax.grid(True, alpha=0.3, axis='x')
         
+        self.figure.text(0.99, 0.01, WATERMARK_TEXT, fontsize=8, color='gray',
+                          ha='right', va='bottom', alpha=0.7, fontstyle='italic')
         self.figure.tight_layout()
         self.canvas.draw()
     

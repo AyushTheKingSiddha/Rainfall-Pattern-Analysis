@@ -1,3 +1,6 @@
+# Author & Developer Watermark: Ayush Siddhas
+# Rainfall Pattern Analysis System for India
+
 import os
 import sys
 
@@ -21,6 +24,9 @@ from concurrent.futures import ThreadPoolExecutor, ProcessPoolExecutor, as_compl
 import multiprocessing as mp
 from typing import Callable, Optional, Dict, Any
 warnings.filterwarnings('ignore')
+
+WATERMARK_TEXT = "Created by Ayush Siddhas"
+
 
 # Machine Learning and Deep Learning
 from sklearn.preprocessing import StandardScaler, MinMaxScaler
@@ -1973,6 +1979,10 @@ class RainfallAnalysis:
         
         plt.title(title, fontsize=14, fontweight='bold', pad=15)
         
+        # Watermark
+        fig.text(0.99, 0.01, WATERMARK_TEXT, fontsize=9, color='gray',
+                 ha='right', va='bottom', alpha=0.7, fontstyle='italic')
+        
         if save_path:
             plt.savefig(save_path, dpi=300, bbox_inches='tight')
             print(f"Saved: {save_path}")
@@ -1998,6 +2008,10 @@ class RainfallAnalysis:
         ax.set_title(title, fontsize=14, fontweight='bold')
         ax.legend()
         ax.grid(True, alpha=0.3)
+        
+        # Watermark
+        fig.text(0.99, 0.01, WATERMARK_TEXT, fontsize=9, color='gray',
+                 ha='right', va='bottom', alpha=0.7, fontstyle='italic')
         
         if save_path:
             plt.savefig(save_path, dpi=300, bbox_inches='tight')
