@@ -1,0 +1,27 @@
+# Data & Large binary files
+*.nc
+*.nc4
+*.HDF5
+*.hdf5
+*.zip
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qpj
+
+# Environment & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+ENV/
+
+# GUI / System logs
+*.log
+.DS_Store
+Thumbs.db
