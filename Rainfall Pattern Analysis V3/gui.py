@@ -1,4 +1,4 @@
-# Author & Developer Watermark: Ayush Siddhas
+# Author & Developer Watermark: Ayush Siddha
 # Rainfall Pattern Analysis GUI Application
 
 import os
@@ -29,7 +29,7 @@ class RainfallAnalysisGUI:
     
     def __init__(self, root):
         self.root = root
-        self.root.title("Rainfall Pattern Analysis System for India | Developed by Ayush Siddhas")
+        self.root.title("Rainfall Pattern Analysis System for India | Developed by Ayush Siddha")
         self.root.geometry("1400x900")
         self.root.state('zoomed')  # Maximize window
         
@@ -72,7 +72,7 @@ class RainfallAnalysisGUI:
         
         # Title with Watermark / Credit
         title_label = ttk.Label(main_container, 
-                               text="🌧️ IMERG GPM Rainfall Pattern Analysis for India (By Ayush Siddhas)",
+                               text="🌧️ IMERG GPM Rainfall Pattern Analysis for India (By Ayush Siddha)",
                                style='Header.TLabel')
         title_label.grid(row=0, column=0, columnspan=2, pady=10)
         

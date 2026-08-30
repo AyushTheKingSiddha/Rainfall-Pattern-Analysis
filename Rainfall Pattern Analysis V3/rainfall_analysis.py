@@ -1,4 +1,4 @@
-# Author & Developer Watermark: Ayush Siddhas
+# Author & Developer Watermark: Ayush Siddha
 # Rainfall Pattern Analysis System for India
 
 import os
@@ -25,7 +25,7 @@ import multiprocessing as mp
 from typing import Callable, Optional, Dict, Any
 warnings.filterwarnings('ignore')
 
-WATERMARK_TEXT = "Created by Ayush Siddhas"
+WATERMARK_TEXT = "Created by Ayush Siddha"
 
 
 # Machine Learning and Deep Learning
